@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Makes website responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CELORA | Fine Jewellery</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Logo -->
+    <div class="background-logo">
+        <img src="images/logo.png" alt="CELORA Logo">
+    </div>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <div class="logo">
+            CELORA
+        </div>
+
+        <nav>
+
+            <a href="#">Home</a>
+
+            <a href="#products">Jewellery</a>
+
+            <a href="#cart">Cart</a>
+
+            <a href="#">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h1>Fine Jewellery Collection</h1>
+
+        <p>
+            Timeless elegance crafted with love and luxury.
+        </p>
+
+        <button onclick="location.href='#products'">
+            Shop Now
+        </button>
+
+    </section>
+
+    <!-- Products -->
+
+    <section class="products" id="products">
+
+        <h2>Our Collection</h2>
+
+<div class="search-box">
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search jewellery..."
+        onkeyup="searchProducts()">
+
+</div>
+<div class="category-buttons">
+
+    <button onclick="filterProducts('all')">All</button>
+
+    <button onclick="filterProducts('ring')">Rings</button>
+
+    <button onclick="filterProducts('necklace')">Necklaces</button>
+
+    <button onclick="filterProducts('earrings')">Earrings</button>
+
+    <button onclick="filterProducts('bracelet')">Bracelets</button>
+
+</div>
+        <div class="product-container">
+
+            <!-- Product 1 -->
+
+            <div class="product">
+
+                <img src="images/ring1.jpg" alt="Ring">
+
+                <h3>4 layered stack on Ring</h3>
+
+                <p>
+                    Premium golden color.
+                </p>
+
+                <h4>৳500</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty1">
+
+                <br><br>
+
+                <button onclick="addToCart('4 layered stack on Ring',500,'qty1')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+<!-- Product 1.1 -->
+
+            <div class="product">
+
+                <img src="images/ring2.jpg" alt="Ring">
+
+                <h3>3 layered stack on Ring</h3>
+
+                <p>
+                    Premium golden color.
+                </p>
+
+                <h4>৳440</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty1">
+
+                <br><br>
+
+                <button onclick="addToCart('3 layered stack on Ring',440,'qty1')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="product">
+
+                <img src="images/keychain1.jpg" alt="keychain">
+
+                <h3>Flower Keychain</h3>
+
+                <p>
+                    Gifts For Her.
+                </p>
+
+                <h4>৳300</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty2">
+
+                <br><br>
+
+                <button onclick="addToCart('Flower Keychain',300,'qty2')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="product">
+
+                <img src="images/Anklet1.jpg" alt="Anklet">
+
+                <h3>Zircona Stone Anklet</h3>
+
+                <p>
+                    Golden Anklet paired with Zircona Stone.
+                </p>
+
+                <h4>৳480</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty3">
+
+                <br><br>
+
+                <button onclick="addToCart('Zircona Stone Anklet',480,'qty3')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+
+            <!-- Product 4 -->
+
+            <div class="product">
+
+                <img src="images/keychain2.jpg" alt="keychain">
+
+                <h3>Bow Shaped Keychain</h3>
+
+                <p>
+                    Gifts For Her.
+                </p>
+
+                <h4>৳320</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty2">
+
+                <br><br>
+
+                <button onclick="addToCart('Bow Shaped Keychain',320,'qty2')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+
+            <!-- Product 5 -->
+
+            <div class="product">
+
+                <img src="images/keychain3.jpg" alt="keychain">
+
+                <h3>Heart Shaped Keychain</h3>
+
+                <p>
+                    Gifts For Her.
+                </p>
+
+                <h4>৳310</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty2">
+
+                <br><br>
+
+                <button onclick="addToCart('Heart Shaped Keychain',310,'qty2')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+
+
+            <!-- Product 6 -->
+
+            <div class="product">
+
+                <img src="images/bracelet1.jpg" alt="Bracelet">
+
+                <h3>Tennis Bracelet</h3>
+
+                <p>
+                    Elegant everyday bracelet.
+                </p>
+
+                <h4>৳420</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty4">
+
+                <br><br>
+
+                <button onclick="addToCart('Tennis Bracelet',420,'qty4')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Product 7 -->
+
+            <div class="product">
+
+                <img src="images/earring1.jpg" alt="earrings">
+
+                <h3>Shiny Synthetic Zircona Earrings</h3>
+
+                <p>
+                    Elegant everyday earring.
+                </p>
+
+                <h4>৳500</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty4">
+
+                <br><br>
+
+                <button onclick="addToCart('Shiny Synthetic Zircona Earrings',500,'qty4')">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Product 8 -->
+
+            <div class="product">
+
+                <img src="images/earring2.jpg" alt="earrings">
+
+                <h3>Luxury Inlaid Synthetic Zircona Earrings</h3>
+
+                <p>
+                    Luxury evening wear.
+                </p>
+
+                <h4>৳580</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty4">
+
+                <br><br>
+
+                <button onclick="addToCart('Luxury Inlaid Synthetic Zircona Earrings',580,'qty4')">
+                
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+<!-- Product 9 -->
+
+            <div class="product">
+
+                <img src="images/earring3.jpg" alt="earrings">
+
+                <h3>1 pc Round Gold Earring </h3>
+
+                <p>
+                    Women's Daily Wear.
+                </p>
+
+                <h4>৳230</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty4">
+
+                <br><br>
+
+                <button onclick="addToCart('1 pc Round Gold Earring ',230,'qty4')">
+                
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+
+<!-- Product 10 -->
+
+            <div class="product">
+
+                <img src="images/earring4.jpg" alt="earrings">
+
+                <h3>Double Hooped Earring </h3>
+
+                <p>
+                    Gala Wear.
+                </p>
+
+                <h4>৳580</h4>
+
+                Quantity
+
+                <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    id="qty4">
+
+                <br><br>
+
+                <button onclick="addToCart('Double Hooped Earring ',580,'qty4')">
+                
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Shopping Cart -->
+
+    <section class="cart" id="cart">
+
+        <h2>Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            Cart is Empty
+
+        </div>
+
+        <h3>
+
+            Total :
+            ৳
+            <span id="total">
+
+                0
+
+            </span>
+
+        </h3>
+
+        <button onclick="checkout()">
+
+            Checkout
+
+        </button>
+
+        <button onclick="clearCart()">
+
+            Clear Cart
+
+        </button>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2025 CELORA Fine Jewellery</p>
+
+        <p>Crafted with Elegance • Designed for You</p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

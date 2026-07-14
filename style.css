@@ -1,0 +1,469 @@
+/* ===========================================
+   CELORA FINE JEWELLERY
+   Luxury Cream Theme
+=========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cormorant Garamond', serif;
+}
+
+body{
+    background:#F8F3EB;
+    color:#F3E6D0;
+    overflow-x:hidden;
+}
+
+/* ===========================================
+   BACKGROUND LOGO
+=========================================== */
+
+.background-logo{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    z-index:-1;
+    opacity:0.14;
+}
+
+.background-logo img{
+    width:700px;
+}
+
+/* ===========================================
+   HEADER
+=========================================== */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 70px;
+    background:rgba(248,243,235,.92);
+    backdrop-filter:blur(10px);
+    box-shadow:0 5px 20px rgba(0,0,0,.06);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:42px;
+    color:#DCC7A1;
+    font-weight:600;
+    letter-spacing:8px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#DCC7A1;
+    margin-left:35px;
+    font-size:22px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#B88A44;
+}
+
+/* ===========================================
+   HERO
+=========================================== */
+
+.hero{
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:72px;
+    color:#DCC7A1;
+    font-weight:600;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:28px;
+    color:#C7B299;
+}
+
+.hero button{
+    margin-top:35px;
+    padding:16px 50px;
+    background:#C8A76B;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:20px;
+    letter-spacing:1px;
+    transition:.3s;
+}
+
+.hero button:hover{
+    background:#A37A37;
+}
+/* ===========================================
+   PRODUCTS
+=========================================== */
+
+.products{
+    padding:70px;
+}
+
+.products h2{
+    text-align:center;
+    font-size:52px;
+    color:#DCC7A1;
+    margin-bottom:45px;
+    letter-spacing:2px;
+}
+
+.product-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:28px;
+}
+
+/* ===========================================
+   PRODUCT CARD
+=========================================== */
+
+.product{
+    background:white;
+    padding:18px;
+    text-align:center;
+    border-radius:0;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+    overflow:hidden;
+    border:1px solid #F1E7D8;
+}
+
+.product:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+}
+
+.product img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    border-radius:0;
+    transition:.4s;
+}
+
+.product:hover img{
+    transform:scale(1.05);
+}
+
+.product h3{
+    margin-top:18px;
+    font-size:28px;
+    color:#B88A44;
+}
+
+.product p{
+    margin:12px 0;
+    color:#7B746C;
+    line-height:1.6;
+    font-size:18px;
+}
+
+.product h4{
+    font-size:24px;
+    color:#B88A44;
+    margin-bottom:15px;
+}
+
+.product input{
+    width:65px;
+    padding:10px;
+    text-align:center;
+    border:1px solid #DDD;
+    font-size:17px;
+}
+
+.product button{
+    width:100%;
+    margin-top:15px;
+    padding:14px;
+    background:#C8A76B;
+    color:white;
+    border:none;
+    border-radius:0;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+    letter-spacing:1px;
+}
+
+.product button:hover{
+    background:#A37A37;
+}
+
+/* ===========================================
+   SEARCH BAR
+=========================================== */
+
+.search-box{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.search-box input{
+    width:380px;
+    max-width:90%;
+    padding:16px;
+    background:white;
+    border:1px solid #E6D8C5;
+    border-radius:0;
+    outline:none;
+    color:#666;
+    font-size:18px;
+    box-shadow:0 5px 18px rgba(0,0,0,.05);
+}
+
+.search-box input::placeholder{
+    color:#B7A58B;
+}
+
+.search-box input:focus{
+    border-color:#C8A76B;
+}
+
+/* ===========================================
+   CATEGORY BUTTONS
+=========================================== */
+
+.category-buttons{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.category-buttons button{
+    background:white;
+    color:#B88A44;
+    border:1px solid #E6D8C5;
+    padding:13px 28px;
+    margin:8px;
+    border-radius:0;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+    box-shadow:0 4px 12px rgba(0,0,0,.05);
+}
+
+.category-buttons button:hover{
+    background:#C8A76B;
+    color:white;
+}
+
+/* ===========================================
+   SHOPPING CART
+=========================================== */
+
+.cart{
+    padding:70px;
+    background:transparent;
+}
+
+.cart h2{
+    text-align:center;
+    font-size:50px;
+    color:#DCC7A1;
+    margin-bottom:40px;
+    letter-spacing:2px;
+}
+
+.cart-item{
+    background:white;
+    padding:22px;
+    margin-bottom:20px;
+    border-radius:0;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    border:1px solid #EFE4D5;
+    color:#555;
+}
+
+.cart-item h4{
+    color:#B88A44;
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.cart-item p{
+    margin:8px 0;
+    font-size:18px;
+}
+
+.cart-item button{
+    margin-top:12px;
+    background:#B88A44;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    cursor:pointer;
+    border-radius:0;
+    transition:.3s;
+}
+
+.cart-item button:hover{
+    background:#8E6733;
+}
+
+.cart h3{
+    text-align:right;
+    margin-top:35px;
+    font-size:34px;
+    color:#DCC7A1;
+}
+
+.cart button{
+    margin-top:20px;
+    margin-right:12px;
+    padding:14px 35px;
+    background:#C8A76B;
+    color:white;
+    border:none;
+    border-radius:0;
+    cursor:pointer;
+    font-size:18px;
+    letter-spacing:1px;
+    transition:.3s;
+}
+
+.cart button:hover{
+    background:#A37A37;
+}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+footer{
+    background:transparent;
+    text-align:center;
+    padding:40px 20px;
+    border-top:1px solid #E8DCCB;
+}
+
+footer p{
+    color:#B8A489;
+    font-size:18px;
+    margin:8px 0;
+    letter-spacing:1px;
+}
+
+/* ===========================================
+   SCROLLBAR
+=========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#F8F3EB;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#D8C1A1;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#B88A44;
+}
+
+/* ===========================================
+   MOBILE RESPONSIVE
+=========================================== */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    padding:20px;
+}
+
+.logo{
+    font-size:32px;
+    letter-spacing:5px;
+}
+
+nav{
+    margin-top:18px;
+}
+
+nav a{
+    display:block;
+    margin:12px 0;
+    text-align:center;
+    font-size:20px;
+}
+
+.hero{
+    padding:90px 20px;
+}
+
+.hero h1{
+    font-size:44px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.background-logo img{
+    width:420px;
+}
+
+.products{
+    padding:20px;
+}
+
+.product-container{
+    grid-template-columns:1fr;
+}
+
+.product img{
+    height:220px;
+}
+
+.search-box input{
+    width:95%;
+}
+
+.category-buttons button{
+    display:block;
+    width:95%;
+    margin:10px auto;
+}
+
+.cart{
+    padding:20px;
+}
+
+.cart h3{
+    text-align:center;
+    font-size:28px;
+}
+
+.cart button{
+    width:100%;
+    margin-bottom:12px;
+}
+
+footer{
+    padding:30px 15px;
+}
+
+}
